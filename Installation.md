@@ -36,3 +36,11 @@ To get started with the Pyppin project, follow these steps:
    pip install -r requirements.txt
    ```
    This will install the packages listed in `requirements.txt` within your virtual environment.
+
+   ( this last step only applies if your using the spacy-transformer-intergration version)
+
+5. This command will download and install the "en_core_web_sm" model in your Python environment. 
+
+   ```bash 
+    python -m spacy download en_core_web_sm
+   ```
